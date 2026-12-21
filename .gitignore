@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment & Credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+data/credentials.enc
+data/.secret.key
+*.pem
+*.key
+
+# Local Databases & Runtime Data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+data/logs/
+logs/
+.backups/
+*.log
+
+# Playwright Browser Sessions & Profile Data
+sessions/
+playwright_session/
+.playwright/
+test-results/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo

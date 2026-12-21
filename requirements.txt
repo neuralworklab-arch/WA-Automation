@@ -1,0 +1,33 @@
+# WhatsApp Message Automation System (Dual Mode)
+# Python 3.12 — Stable, mutually compatible pinned ranges
+
+# Frontend Dashboard
+streamlit>=1.40.0,<2.0.0
+
+# Browser Automation (Mode B — NO Selenium)
+playwright>=1.49.0,<2.0.0
+
+# HTTP Client (Mode A — Official Meta Cloud API)
+httpx>=0.27.2,<1.0.0
+
+# Excel Processing
+pandas>=2.2.3,<3.0.0
+openpyxl>=3.1.5,<4.0.0
+
+# Database ORM
+SQLAlchemy>=2.0.36,<3.0.0
+
+# Validation & Settings
+pydantic>=2.9.2,<3.0.0
+pydantic-settings>=2.6.1,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Phone Number Validation
+phonenumbers>=8.13.50,<9.0.0
+
+# Local Credential Encryption
+cryptography>=43.0.3,<45.0.0
+
+# Automated Testing
+pytest>=8.3.4,<9.0.0
+pytest-mock>=3.14.0,<4.0.0

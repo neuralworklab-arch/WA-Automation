@@ -1,0 +1,50 @@
+{
+  "country": "IN",
+  "country_name": "India (+91)",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "effective_date": "2026-10-01",
+  "verified_date": "2026-12-20",
+  "billing_model": "per_delivered_message",
+  "source_url": "https://developers.facebook.com/docs/whatsapp/pricing",
+  "notes": "Direct Meta list rates in INR per delivered message, excluding 18% GST and any Business Solution Provider (BSP) fees. Verify against the live Meta Business Platform rate card before billing commitments.",
+  "rates": {
+    "marketing": 0.8631,
+    "utility": 0.1150,
+    "authentication": 0.1150,
+    "service": 0.1150
+  },
+  "free_allowances": {
+    "service_messages_per_month_per_number": 1000,
+    "free_entry_point_window_hours": 168,
+    "free_entry_point_note": "Messages sent during an active Click-to-WhatsApp ad or Facebook Page CTA Free Entry Point window are free of Meta charges. Inbound user messages are always free."
+  },
+  "taxes": {
+    "gst_rate": 0.18,
+    "tax_label": "GST (18%)"
+  },
+  "provider_fees": {
+    "bsp_markup_per_message": 0.0,
+    "bsp_monthly_platform_fee": 0.0,
+    "note": "Zero when connecting directly to Meta Cloud API. Configure markup/subscription fee if using a BSP."
+  },
+  "volume_tiers": {
+    "marketing": [],
+    "utility": [
+      {
+        "min_volume": 0,
+        "max_volume": null,
+        "unit_rate": 0.1150,
+        "label": "Standard tier (enterprise volume slabs apply only above Meta's published multi-million monthly thresholds; editable in Settings / Cost Calculator)"
+      }
+    ],
+    "authentication": [
+      {
+        "min_volume": 0,
+        "max_volume": null,
+        "unit_rate": 0.1150,
+        "label": "Standard tier"
+      }
+    ]
+  }
+}
